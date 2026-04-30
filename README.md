@@ -6,8 +6,8 @@ A two-player fighting game built from scratch on a TI MSPM0G3507 microcontroller
 
 ## Demo Video
 
->
-<video src="ECE319K_Lab9H/docs/IMG_7729.mov" width="100%" height="100%" controls></video>
+>https://github.com/user-attachments/assets/20e17237-8d90-4ab2-bf9b-af66051feacf
+
 ---
 
 ## Project Photos
