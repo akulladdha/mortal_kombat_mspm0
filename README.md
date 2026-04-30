@@ -1,24 +1,24 @@
 # Mortal Kombat — TI MSPM0G3507
 
-A two-player fighting game built from scratch on a TI MSPM0G3507 microcontroller for ECE319H (Lab 9H). Inspired by Mortal Kombat, the game features character selection, health bars, round-based combat, animated sprites, background music, and sound effects — all running on bare-metal embedded C++.
+A two-player fighting game built from scratch on a TI MSPM0G3507 microcontroller for ECE319H (Lab 9H). Inspired by Mortal Kombat, the game features character selection, health bars, round-based combat, animated sprites, background music, and sound effects — all running on bare-metal embedded C++. Prioritized organized breadboard development for LCD visibility and gameplay ease.
 
 ---
 
 ## Demo Video
 
-> **[Insert demo video here]**
-
+>
+<video src="ECE319K_Lab9H/docs/IMG_7729.mov" width="100%" height="100%" controls></video>
 ---
 
 ## Project Photos
 
 | Hardware Setup | Character Select Screen | In-Game |
 |---|---|---|
-| _photo_ | _screenshot_ | _screenshot_ |
+|![Hardware Setup](ECE319K_Lab9H/docs/IMG_7721.jpeg)| ![Character Select](ECE319K_Lab9H/docs/IMG_7722.jpeg)| ![In Game](ECE319K_Lab9H/docs/IMG_7724.jpeg) |
 
 | Round Screen | Victory Screen |
 |---|---|
-| _screenshot_ | _screenshot_ |
+|![Round Screen](ECE319K_Lab9H/docs/IMG_7723.jpeg)|![Victory Screen](ECE319K_Lab9H/docs/IMG_7725.jpeg)|
 
 ---
 
@@ -118,3 +118,4 @@ The original script read from byte 0, which is the RIFF header (`82 73 70 70` = 
 
 - Third character sprite is a placeholder (reuses character 1 data).
 - No combo system or special moves.
+- Building a housing and a transferring wiring to a PCB for a more polished finish
